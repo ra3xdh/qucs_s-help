@@ -1,4 +1,4 @@
-# Using Verilog-A Models with QUCS-S
+# Using Verilog-A Models
 
 (verilog-a-introduction)=
 ## Introduction
