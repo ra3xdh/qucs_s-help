@@ -84,7 +84,7 @@ An example of the _Properties_ dialog for a _Cartesian Diagram_ in Qucs-S, with 
 
 You'll need to choose at least one variable to graph on the _Diagram_. In this case, we'll graph the voltage at the node labeled ``out``. We can do this by double-clicking ``ac.v(out)`` in the "Dataset" section of the dialog.
 
-With the ngspice backend in the example above, variables are in the form ``simtype.datatype(netname)``, where ``simtype`` is the simulation type (AC, transient, etc), ``datatype`` is the electrical data type (voltage, current, etc), and ``netname`` is the label applied to the circuit node.
+With the ngspice backend in the example above, variables are in the form ``simtype.datatype(netname)``, where ``simtype`` is the simulation type (AC, transient, etc), ``datatype`` is the electrical data type (voltage, current, etc), and ``netname`` is the label applied to the circuit node. To graph currents, power, or the voltage between two nodes, see [Measuring Voltage, Current, and Power](/overview/measuring-voltage-current-power).
 
 ```{tip}
 Variables may appear with a different naming convention when using other simulation backends, but navigating the Properties dialog is the same.
