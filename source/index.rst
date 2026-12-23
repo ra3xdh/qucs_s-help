@@ -51,6 +51,7 @@ Otherwise, continue on through this documentation to learn more about QUCS-S.
    /overview/choosing-a-sim-backend
    /overview/simulation-types/index
    /overview/equations-and-parameters/index
+   /overview/measuring-voltage-current-power
    /overview/displaying-results
 
 .. toctree::
