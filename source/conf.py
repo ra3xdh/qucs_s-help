@@ -12,7 +12,8 @@ from sphinxawesome_theme.postprocess import Icons
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'QUCS-S Documentation'
-copyright = '2025, The QUCS-S Contributors. Licensed under GNU Free Documentation License v1.3.'
+license_notice = 'Licensed under GNU Free Documentation License v1.3.'
+copyright = f'2025, The QUCS-S Contributors. {license_notice}'
 author = 'The QUCS-S Contributors'
 
 # -- General configuration ---------------------------------------------------
@@ -47,6 +48,31 @@ exclude_patterns = ['**/*.exclude.md', '**/*.exclude.rst']
 # Cuts down on clutter factor.
 epub_show_urls = 'footnote'
 
+# -- Options for offline documentation ---------------------------------------
+
+latex_appendices = ['license']
+epub_post_files = [('license.xhtml', 'GNU Free Documentation License')]
+epub_use_index = False # Otherwise Sphinx appends an empty index after the license.
+
+# Place the notice below Sphinx's running footer, including on the title page.
+latex_elements = {
+    'preamble': r'''
+\AddToHook{shipout/foreground}{
+    \put(0,\dimexpr 24pt-\paperheight\relax){
+        \makebox[\paperwidth]{\sffamily\footnotesize %s}
+    }
+}
+''' % license_notice,
+}
+
+
+def exclude_offline_license(app):
+    if app.builder.name not in ('latex', 'epub'):
+        app.config.exclude_patterns.append('license.md')
+
+
+def setup(app):
+    app.connect('builder-inited', exclude_offline_license)
 
 
 # -- Options for HTML output -------------------------------------------------
