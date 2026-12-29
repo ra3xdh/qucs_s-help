@@ -6,6 +6,13 @@
 Welcome to the Qucs-S Documentation!
 ==========================================
 
+.. only:: latex or epub
+
+   This manual is a work in progress. Read the Docs automatically builds it with Sphinx from the
+   `Qucs-S documentation repository <https://github.com/ra3xdh/qucs_s-help>`__.
+   If you find an error, please `open an issue on GitHub <https://github.com/ra3xdh/qucs_s-help/issues/new>`__.
+   Pull requests are also welcome!
+
 Qucs-S is a circuit simulation program, forked from the original `Qucs circuit simulator. <https://qucs.sourceforge.net/>`_
 
 Qucs-S aims to provide a convenient, unified GUI around various free circuit simulation kernels (such as ngspice, Xyce, Qucsator, etc). It merges the power of SPICE with the simplicity of the Qucs GUI.
@@ -22,7 +29,9 @@ You may wish to:
 * `Donate to the project via Boosty <https://boosty.to/qucs_s>`_
 * `View Legacy Documentation (largely obsolete, but maintained for reference) <https://qucs-s-help.readthedocs.io/en/legacy/>`_
 
-Please be advised that this documentation is a work-in-progress. However, if you find an error in this documentation, please `submit an issue on the docs repository on GitHub. <https://github.com/ra3xdh/qucs_s-help/issues/new>`_ Pull requests are also welcomed!
+.. only:: not (latex or epub)
+
+   Please be advised that this documentation is a work-in-progress. However, if you find an error in this documentation, please `submit an issue on the docs repository on GitHub. <https://github.com/ra3xdh/qucs_s-help/issues/new>`_ Pull requests are also welcomed!
 
 Otherwise, continue on through this documentation to learn more about QUCS-S.
 

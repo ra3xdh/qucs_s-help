@@ -1,0 +1,9 @@
+{% extends "!layout.html" %}
+
+{% block footer -%}
+  {%- if builder == "epub" %}
+    <div class="footer" role="contentinfo">&#169; {{ copyright|e }}</div>
+  {%- else -%}
+    {{ super() }}
+  {%- endif -%}
+{% endblock %}
